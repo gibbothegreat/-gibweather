@@ -2,29 +2,29 @@
   "available": true,
   "station": "LXGB",
   "station_name": "Gibraltar Airport",
-  "observed_at": "2026-11-29T20:20:00Z",
-  "raw": "METAR LXGB 292020Z AUTO 26004KT 9999 BKN220/// 15/11 Q1025",
-  "wind_direction_deg": 260,
+  "observed_at": "2026-11-30T02:20:00Z",
+  "raw": "METAR LXGB 300220Z AUTO 27002KT 9999 OVC014/// 13/11 Q1025",
+  "wind_direction_deg": 270,
   "variable_wind": false,
-  "wind_speed_kt": 4,
+  "wind_speed_kt": 2,
   "wind_gust_kt": null,
-  "wind_speed_kmh": 7.4,
+  "wind_speed_kmh": 3.7,
   "wind_gust_kmh": null,
   "visibility_m": 10000,
   "visibility_10km_or_more": true,
-  "temperature_c": 15.0,
+  "temperature_c": 13.0,
   "dew_point_c": 11.0,
-  "relative_humidity_pct": 77.0,
+  "relative_humidity_pct": 87.7,
   "pressure_hpa": 1025,
   "clouds": [
     {
-      "amount": "BKN",
-      "height_ft": 22000
+      "amount": "OVC",
+      "height_ft": 1400
     }
   ],
-  "ceiling_ft": 22000,
+  "ceiling_ft": 1400,
   "weather_codes": [],
   "source": "AviationWeather.gov / NOAA-NWS Aviation Weather Center",
   "source_url": "https://aviationweather.gov/api/data/metar?ids=LXGB&format=raw&hours=2",
-  "retrieved_at": "2026-11-29T20:59:05.705763Z"
+  "retrieved_at": "2026-11-30T02:45:58.112725Z"
 }
