@@ -2,39 +2,33 @@
   "available": true,
   "station": "LXGB",
   "station_name": "Gibraltar Airport",
-  "observed_at": "2026-12-07T08:50:00Z",
-  "raw": "METAR LXGB 070850Z 09012KT 9999 FEW014 BKN030 15/12 Q1027 TEMPO 6000 SHRA SCT011",
-  "wind_direction_deg": 90,
+  "observed_at": "2026-12-07T22:50:00Z",
+  "raw": "METAR LXGB 072250Z AUTO 10019KT 9999 FEW028/// OVC055/// 17/12 Q1031",
+  "wind_direction_deg": 100,
   "variable_wind": false,
-  "wind_speed_kt": 12,
+  "wind_speed_kt": 19,
   "wind_gust_kt": null,
-  "wind_speed_kmh": 22.2,
+  "wind_speed_kmh": 35.2,
   "wind_gust_kmh": null,
   "visibility_m": 10000,
   "visibility_10km_or_more": true,
-  "temperature_c": 15.0,
+  "temperature_c": 17.0,
   "dew_point_c": 12.0,
-  "relative_humidity_pct": 82.3,
-  "pressure_hpa": 1027,
+  "relative_humidity_pct": 72.4,
+  "pressure_hpa": 1031,
   "clouds": [
     {
       "amount": "FEW",
-      "height_ft": 1400
+      "height_ft": 2800
     },
     {
-      "amount": "BKN",
-      "height_ft": 3000
-    },
-    {
-      "amount": "SCT",
-      "height_ft": 1100
+      "amount": "OVC",
+      "height_ft": 5500
     }
   ],
-  "ceiling_ft": 3000,
-  "weather_codes": [
-    "SHRA"
-  ],
+  "ceiling_ft": 5500,
+  "weather_codes": [],
   "source": "AviationWeather.gov / NOAA-NWS Aviation Weather Center",
   "source_url": "https://aviationweather.gov/api/data/metar?ids=LXGB&format=raw&hours=2",
-  "retrieved_at": "2026-12-07T09:05:22.782876Z"
+  "retrieved_at": "2026-12-07T23:02:54.172909Z"
 }
